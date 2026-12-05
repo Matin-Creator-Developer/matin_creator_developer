@@ -574,12 +574,12 @@ body.home-body {
 }
 
 [dir="rtl"] .nav-drawer {
-    right: 0;
-    transform: translateX(105%);
-}
-[dir="ltr"] .nav-drawer {
     left: 0;
     transform: translateX(-105%);
+}
+[dir="ltr"] .nav-drawer {
+    right: 0;
+    transform: translateX(105%);
 }
 .nav-drawer.open {
     transform: translateX(0) !important;
