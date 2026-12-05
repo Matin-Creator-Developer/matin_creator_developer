@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Matin Mohammadi</title>
+    <meta name="description" content="Mobile and web applications built by Matin Mohammadi including BodyMod and MegaCalc.">
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-page theme-projects">
+
+    <!-- Top Navbar & Hamburger Button -->
+    <nav class="top-nav">
+        <a href="en.home.html" class="nav-brand">
+            <img src="profile.png" alt="Matin Mohammadi" onerror="this.style.display='none'">
+            <span>Matin.Dev</span>
+        </a>
+        <div class="nav-controls">
+            <a href="fa.projects.html" class="lang-pill">FA 🇮🇷</a>
+            <button id="menu-open-btn" class="hamburger-btn" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hamburger Drawer -->
+    <div id="drawer-overlay" class="drawer-overlay"></div>
+    <aside id="nav-drawer" class="nav-drawer" aria-label="Site navigation">
+        <div class="drawer-header">
+            <span class="drawer-title">Navigation</span>
+            <button id="menu-close-btn" class="drawer-close" aria-label="Close menu">✕</button>
+        </div>
+        <div class="drawer-links">
+            <a href="en.home.html" class="drawer-link">🏠 Home (Matrix)</a>
+            <a href="en.projects.html" class="drawer-link active">🚀 Projects & Apps</a>
+            <a href="en.skills.html" class="drawer-link">💻 Skills & Tech Stack</a>
+            <a href="en.support.html" class="drawer-link">☕ Order & Support</a>
+            <a href="en.about.html" class="drawer-link">📖 About Me</a>
+            <a href="en.contact.html" class="drawer-link">💬 Contact</a>
+            <a href="index.html" class="drawer-link">💊 Back to Gateway</a>
+        </div>
+        <div class="drawer-footer">matin-mohammadi.ir</div>
+    </aside>
+
+    <main class="page-container">
+        <section class="page-hero reveal">
+            <h1>🚀 Projects & Applications</h1>
+            <p>Real-world mobile and web products designed, engineered, and deployed from scratch.</p>
+        </section>
+
+        <section class="cards-grid">
+            <!-- BodyMod -->
+            <article class="ui-card reveal">
+                <h2>💪 BodyMod</h2>
+                <p>
+                    An AI-powered fitness, calorie-tracking, and workout planning companion. Built with a fast, modern interface and secured serverless backend for daily training and nutrition.
+                </p>
+                <div class="skill-tags" style="margin-top:14px;">
+                    <span class="skill-tag">Flutter</span>
+                    <span class="skill-tag">AI Assistant</span>
+                    <span class="skill-tag">Cloudflare Workers</span>
+                    <span class="skill-tag">Android</span>
+                </div>
+                <div class="btn-row">
+                    <a href="https://bodymod.matin-mohammadi.ir" target="_blank" class="action-btn btn-primary">🌐 Visit Website</a>
+                    <!-- Uncomment after publishing on Google Play & App Store
+                    <a href="https://play.google.com/store/apps/details?id=ir.matinmohammadi.bodymod" target="_blank" class="action-btn btn-bazaar">▶ Google Play</a>
+                    <a href="https://apps.apple.com/app/ir.matinmohammadi.bodymod" target="_blank" class="action-btn btn-myket">🍎 App Store</a>
+                    -->
+                    <a href="https://github.com/Matin-Creator-Developer/bodymod" target="_blank" class="action-btn btn-github">💻 GitHub</a>
+                </div>
+            </article>
+
+            <!-- MegaCalc -->
+            <article class="ui-card reveal">
+                <h2>👽 MegaCalc</h2>
+                <p>
+                    An arbitrary-precision scientific & astronomical calculator with zero e+ overflow. Displays every single digit and reads massive numbers up to Vigintillion in words — available on Web and Android.
+                </p>
+                <div class="skill-tags" style="margin-top:14px;">
+                    <span class="skill-tag">Flutter</span>
+                    <span class="skill-tag">BigInt Engine</span>
+                    <span class="skill-tag">Web App</span>
+                    <span class="skill-tag">100% Offline</span>
+                </div>
+                <div class="btn-row">
+                    <a href="https://megacalc.matin-mohammadi.ir" target="_blank" class="action-btn btn-primary">🌐 Launch Web App</a>
+                    <!-- Uncomment after publishing on Google Play & App Store
+                    <a href="https://play.google.com/store/apps/details?id=ir.matinmohammadi.megacalc" target="_blank" class="action-btn btn-bazaar">▶ Google Play</a>
+                    <a href="https://apps.apple.com/app/ir.matinmohammadi.megacalc" target="_blank" class="action-btn btn-myket">🍎 App Store</a>
+                    -->
+                    <a href="https://github.com/Matin-Creator-Developer/megacalc" target="_blank" class="action-btn btn-github">💻 GitHub</a>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer with GitHub Pages & Cloudflare Badges -->
+    <footer class="site-footer">
+        <div class="footer-badges">
+            <a href="https://github.com/Matin-Creator-Developer/matin_creator_developer" target="_blank">
+                <img src="https://img.shields.io/badge/Hosted_by-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hosted by GitHub Pages">
+            </a>
+            <a href="https://www.cloudflare.com" target="_blank">
+                <img src="https://img.shields.io/badge/Powered_by-Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Powered by Cloudflare">
+            </a>
+        </div>
+        <p class="footer-copy">&copy; 2026 | Made with ❤️ by Matin on a budget phone & Termux</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

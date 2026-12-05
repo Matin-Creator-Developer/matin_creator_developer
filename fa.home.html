@@ -3,112 +3,134 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>آکادمی متین | مرکز فرماندهی</title>
+    <title>متین محمدی | توسعه‌دهنده اپلیکیشن و وب</title>
+    <meta name="description" content="وب‌سایت شخصی متین محمدی؛ توسعه‌دهنده اپلیکیشن‌های موبایل (Flutter) و وب. مشاهده نمونه‌کارها، مهارت‌ها و راه‌های ارتباطی.">
     <link rel="icon" type="image/jpeg" href="logo.jpg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="home-body">
 
     <div class="video-background">
-        <video autoplay loop muted playsinline><source src="matrix.mp4" type="video/mp4"></video>
+        <video autoplay loop muted playsinline>
+            <source src="matrix.mp4" type="video/mp4">
+        </video>
     </div>
+    <div class="video-overlay"></div>
 
-    <div id="main-content" class="content-wrapper">
-        <header class="profile-header">
-            <div class="profile-pic-placeholder">
-                <img src="profile.png" alt="متین محمدی" id="profile-img" onerror="this.style.display='none'">
-            </div>
-            <h1 class="logo">متین محمدی</h1>
-            <p class="badass-bio">من متین هستم. اینجا قرار نیست بهت انگیزه بدم، قراره بیدارت کنم.</p>
-            
-            <!-- دکمه نفوذ به ماتریکس -->
-            <button id="google-login-btn" class="mcd-matrix-btn">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Logo" width="20">
-                نفوذ به هسته ماتریکس
+    <!-- نوار بالای صفحه و دکمه همبرگری -->
+    <nav class="top-nav">
+        <a href="fa.home.html" class="nav-brand">
+            <img src="profile.png" alt="متین محمدی" onerror="this.style.display='none'">
+            <span>Matin.Dev</span>
+        </a>
+        <div class="nav-controls">
+            <a href="en.home.html" class="lang-pill">EN 🇺🇸</a>
+            <button id="menu-open-btn" class="hamburger-btn" aria-label="باز کردن منو">
+                <span></span>
+                <span></span>
+                <span></span>
             </button>
+        </div>
+    </nav>
 
-            <!-- دکمه خروج اضطراری -->
-            <button id="logout-btn" class="mcd-logout-btn" style="display: none;">
-                🔌 قطع ارتباط با ماتریکس
-            </button>
-        </header>
+    <!-- منوی کشویی همبرگری -->
+    <div id="drawer-overlay" class="drawer-overlay"></div>
+    <aside id="nav-drawer" class="nav-drawer" aria-label="منوی سایت">
+        <div class="drawer-header">
+            <span class="drawer-title">منوی اصلی</span>
+            <button id="menu-close-btn" class="drawer-close" aria-label="بستن منو">✕</button>
+        </div>
+        <div class="drawer-links">
+            <a href="fa.home.html" class="drawer-link active">🏠 صفحه اصلی (ماتریکس)</a>
+            <a href="fa.projects.html" class="drawer-link">🚀 نمونه‌کارها و اپ‌ها</a>
+            <a href="fa.skills.html" class="drawer-link">💻 مهارت‌ها و تکنولوژی‌ها</a>
+            <a href="fa.support.html" class="drawer-link">☕ سفارش پروژه و حمایت</a>
+            <a href="fa.about.html" class="drawer-link">📖 درباره من</a>
+            <a href="fa.contact.html" class="drawer-link">💬 ارتباط با من</a>
+            <a href="index.html" class="drawer-link">💊 بازگشت به دروازه ورود</a>
+        </div>
+        <div class="drawer-footer">matin-mohammadi.ir</div>
+    </aside>
 
-        <main>
-            <div class="links-grid">
-                <a href="https://youtube.com/@matin_creator_developer" class="glass-btn neon-youtube" target="_blank">
-                   <img src="YouTube.jpg" alt="YouTube" class="btn-icon" onerror="this.style.display='none'"> YouTube
+    <!-- محتوای اصلی لندینگ پیج -->
+    <main class="home-wrapper">
+        <section class="hero-card reveal">
+            <div class="profile-ring">
+                <img src="profile.png" alt="متین محمدی" onerror="this.style.display='none'">
+            </div>
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                آماده برای پروژه‌های خلاقانه
+            </div>
+            <h1 class="hero-title">متین محمدی</h1>
+            <p class="hero-subtitle">
+                توسعه‌دهنده اپلیکیشن‌های موبایل، وب و ابزارهای دیجیتال.
+            </p>
+            <p class="hero-hint">
+                اینجا آخرین ایستگاه دنیای دارکِ ماتریکسه؛ از دکمه‌های زیر یا منوی بالا هر بخشی رو انتخاب کنی، وارد دنیای روشن و اختصاصیِ همون بخش می‌شی 👇
+            </p>
+
+            <div class="portal-grid">
+                <a href="fa.projects.html" class="portal-btn portal-projects">
+                    <div class="p-icon">🚀</div>
+                    <div class="p-text">
+                        <strong>نمونه‌کارها</strong>
+                        <span>بادی‌مود و ماشین‌حساب فضایی‌ها</span>
+                    </div>
                 </a>
-                <a href="https://aparat.com/matin_creator_developer" class="glass-btn neon-aparat" target="_blank">
-                   <img src="Aparat.jpg" alt="Aparat" class="btn-icon" onerror="this.style.display='none'"> Aparat
+
+                <a href="fa.skills.html" class="portal-btn portal-skills">
+                    <div class="p-icon">💻</div>
+                    <div class="p-text">
+                        <strong>مهارت‌ها</strong>
+                        <span>زبان‌ها، فریم‌ورک‌ها و ابزارها</span>
+                    </div>
                 </a>
-                <a href="https://instagram.com/matin._.creator_developer" class="glass-btn neon-instagram" target="_blank">
-                    <img src="instagram.png" alt="Instagram" class="btn-icon" onerror="this.style.display='none'"> Instagram
+
+                <a href="fa.support.html" class="portal-btn portal-support">
+                    <div class="p-icon">☕</div>
+                    <div class="p-text">
+                        <strong>سفارش و حمایت</strong>
+                        <span>ثبت سفارش پروژه و دونیت</span>
+                    </div>
                 </a>
-                <a href="https://tiktok.com/@matin_creator_developer" class="glass-btn neon-tiktok" target="_blank">
-                    <img src="TikTok.png" alt="TikTok" class="btn-icon" onerror="this.style.display='none'"> TikTok
+
+                <a href="fa.about.html" class="portal-btn portal-about">
+                    <div class="p-icon">📖</div>
+                    <div class="p-text">
+                        <strong>درباره من</strong>
+                        <span>داستان شروع و مسیر کدنویسی</span>
+                    </div>
                 </a>
-                <a href="https://github.com/Matin-Creator-Developer" class="glass-btn neon-github" target="_blank">
-                    <img src="github.jpg" alt="GitHub" class="btn-icon" onerror="this.style.display='none'"> GitHub
-                </a>
-                <a href="https://t.me/matin_creator_developer" class="glass-btn neon-telegram" target="_blank">
-                    <img src="telegram.png" alt="Telegram" class="btn-icon" onerror="this.style.display='none'"> Telegram (PV)
-                </a>
-                <a href="https://t.me/MCD_Ads" class="glass-btn neon-telegram" target="_blank">
-                    <img src="telegram.png" alt="Telegram" class="btn-icon" onerror="this.style.display='none'"> Telegram (Ads)
-                </a>
-                <a href="mailto:info@matin-mohammadi.ir" class="glass-btn neon-gmail">
-                    <img src="Gmail.jpg" alt="Gmail" class="btn-icon" onerror="this.style.display='none'"> E-mail
-                </a>
-                <a href="https://rubika.ir/matin_creator_developer" class="glass-btn neon-rubika" target="_blank">
-                    <img src="rubika.png" alt="Rubika" class="btn-icon" onerror="this.style.display='none'"> Rubika (PV)
-                </a>
-                <a href="https://rubika.ir/MCD_Academy" class="glass-btn neon-rubika" target="_blank">
-                    <img src="rubika.png" alt="Rubika" class="btn-icon" onerror="this.style.display='none'"> Rubika (Academy)
-                </a>
-                <a href="https://rubika.ir/MCD_Ads" class="glass-btn neon-rubika" target="_blank">
-                    <img src="rubika.png" alt="Rubika" class="btn-icon" onerror="this.style.display='none'"> Rubika (Ads)
-                </a>
-                <a href="https://wa.me/matin_creator_developer" class="glass-btn neon-whatsapp" target="_blank">
-                    <img src="whatsapp.png" alt="WhatsApp" class="btn-icon" onerror="this.style.display='none'"> WhatsApp
-                </a>
-                <a href="https://www.linkedin.com/in/matin-mohammadi-a988a3271" class="glass-btn neon-linkedin" target="_blank">
-                    <img src="linkedin.png" alt="LinkedIn" class="btn-icon" onerror="this.style.display='none'"> LinkedIn
+
+                <a href="fa.contact.html" class="portal-btn portal-contact">
+                    <div class="p-icon">💬</div>
+                    <div class="p-text">
+                        <strong>ارتباط با من</strong>
+                        <span>راه‌های تماس و شبکه‌های اجتماعی</span>
+                    </div>
                 </a>
             </div>
+        </section>
+    </main>
 
-            <!-- باکس خدمات و ثبت سفارش -->
-            <div id="service-box" class="service-box">
-                <h3>طراحی وب‌سایت شخصی</h3>
-                <p>طراحی سایت با استایل دارک و انیمیشن بک‌گراند ماتریکسی، ریسپانسیو و بهینه.</p>
-                <div class="price">۱,۵۰۰,۰۰۰ تومان</div>
-                <button id="order-btn" class="order-btn">ثبت سفارش (نیاز به ورود)</button>
-            </div>
-
-            <!-- پیام موفقیت سایبری (پیش‌فرض مخفی) -->
-            <div id="success-box" class="service-box" style="display: none; border-color: #00ff00; box-shadow: 0 0 20px rgba(0,255,0,0.5);">
-                <h3 style="color: #00ff00;">تراکنش تایید شد! 🟢</h3>
-                <p style="color: #ffffff; font-size: 15px; margin-top: 10px; line-height: 1.6;">
-                    محموله مالی با موفقیت به حساب مرکزی ماتریکس واریز شد. حالا از طریق تلگرام یا ایمیل بالا بهم پیام بده و جزئیات پروژه‌ت رو بگو تا در سریع‌ترین زمان ممکن استارت بزنیم.
-                </p>
-            </div>
-
-            <!-- باکس دونیتو -->
-            <div class="service-box" style="border-color: #ff3333;">
-                <h3 style="color: #ff3333;">حمایت از سیستم</h3>
-                <p>اگه با این معماری و کدهای من حال کردی، می‌تونی برای ارتقای تجهیزات پایگاه یه قهوه مهمونم کنی.</p>
-                <a href="https://donito.me/mcd_donate" target="_blank" class="order-btn" style="background-color: #ff3333; color: white; margin-top: 15px; display: inline-block;">دونیت به متین ☕</a>
-            </div>
-        </main>
-
-        <footer>
-            <a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=7402087&Code=loLTovgNzrkIlmjVEZMRd1xI1EHW0yVA'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=7402087&Code=loLTovgNzrkIlmjVEZMRd1xI1EHW0yVA' alt='' style='cursor:pointer' code='loLTovgNzrkIlmjVEZMRd1xI1EHW0yVA'></a>
-            <br>
-            <p>&copy; 2026 | ساخته شده با ❤️ توسط متین با یک گوشی اقتصادی و ترموکس</p>
-            <a href="https://github.com/Matin-Creator-Developer/matin_creator_developer" target="_blank" style="margin-bottom: 15px; display: inline-block;">
-                <img src="https://img.shields.io/badge/Hosted_on-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hosted on GitHub Pages" style="border-radius: 8px; box-shadow: 0 0 10px rgba(0,255,0,0.3); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+    <!-- فوتر با اینماد + برچسب‌های گیت‌هاب و کلودفلر -->
+    <footer class="site-footer">
+        <div class="enamad-box">
+            <a referrerpolicy="origin" target="_blank" href="https://trustseal.enamad.ir/?id=7402087&Code=loLTovgNzrkIlmjVEZMRd1xI1EHW0yVA">
+                <img referrerpolicy="origin" src="https://trustseal.enamad.ir/logo.aspx?id=7402087&Code=loLTovgNzrkIlmjVEZMRd1xI1EHW0yVA" alt="نماد اعتماد الکترونیکی" code="loLTovgNzrkIlmjVEZMRd1xI1EHW0yVA">
             </a>
-        </footer>
-    </div>
+        </div>
+        <div class="footer-badges">
+            <a href="https://github.com/Matin-Creator-Developer/matin_creator_developer" target="_blank">
+                <img src="https://img.shields.io/badge/Hosted_by-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hosted by GitHub Pages">
+            </a>
+            <a href="https://www.cloudflare.com" target="_blank">
+                <img src="https://img.shields.io/badge/Powered_by-Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Powered by Cloudflare">
+            </a>
+        </div>
+        <p class="footer-copy">&copy; 2026 | ساخته شده با ❤️ توسط متین با یک گوشی اقتصادی و ترموکس</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>

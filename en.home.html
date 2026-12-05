@@ -3,98 +3,129 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matin Academy | Command Center</title>
+    <title>Matin Mohammadi | Mobile & Web Developer</title>
+    <meta name="description" content="Personal website of Matin Mohammadi — Mobile (Flutter) & Web Developer. Explore projects, skills, and contact links.">
     <link rel="icon" type="image/jpeg" href="logo.jpg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="home-body">
 
     <div class="video-background">
-        <video autoplay loop muted playsinline><source src="matrix.mp4" type="video/mp4"></video>
+        <video autoplay loop muted playsinline>
+            <source src="matrix.mp4" type="video/mp4">
+        </video>
     </div>
+    <div class="video-overlay"></div>
 
-    <div id="main-content" class="content-wrapper">
-        <header class="profile-header">
-            <div class="profile-pic-placeholder">
-                <img src="profile.png" alt="Matin" id="profile-img" onerror="this.style.display='none'">
-            </div>
-            <h1 class="logo">Matin Mohammadi</h1>
-            <p class="badass-bio">I am Matin. I'm not here to motivate you, I'm here to wake you up.</p>
-            
-            <!-- دکمه نفوذ به ماتریکس -->
-            <button id="google-login-btn" class="mcd-matrix-btn">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Logo" width="20">
-                Penetrating the Matrix Core
+    <!-- Top Navbar & Hamburger Button -->
+    <nav class="top-nav">
+        <a href="en.home.html" class="nav-brand">
+            <img src="profile.png" alt="Matin Mohammadi" onerror="this.style.display='none'">
+            <span>Matin.Dev</span>
+        </a>
+        <div class="nav-controls">
+            <a href="fa.home.html" class="lang-pill">FA 🇮🇷</a>
+            <button id="menu-open-btn" class="hamburger-btn" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
             </button>
+        </div>
+    </nav>
 
-            <!-- دکمه خروج اضطراری -->
-            <button id="logout-btn" class="mcd-logout-btn" style="display: none;">
-                🔌 Disconnect from Matrix
-            </button>
-        </header>
+    <!-- Hamburger Drawer -->
+    <div id="drawer-overlay" class="drawer-overlay"></div>
+    <aside id="nav-drawer" class="nav-drawer" aria-label="Site navigation">
+        <div class="drawer-header">
+            <span class="drawer-title">Navigation</span>
+            <button id="menu-close-btn" class="drawer-close" aria-label="Close menu">✕</button>
+        </div>
+        <div class="drawer-links">
+            <a href="en.home.html" class="drawer-link active">🏠 Home (Matrix)</a>
+            <a href="en.projects.html" class="drawer-link">🚀 Projects & Apps</a>
+            <a href="en.skills.html" class="drawer-link">💻 Skills & Tech Stack</a>
+            <a href="en.support.html" class="drawer-link">☕ Order & Support</a>
+            <a href="en.about.html" class="drawer-link">📖 About Me</a>
+            <a href="en.contact.html" class="drawer-link">💬 Contact</a>
+            <a href="index.html" class="drawer-link">💊 Back to Gateway</a>
+        </div>
+        <div class="drawer-footer">matin-mohammadi.ir</div>
+    </aside>
 
-        <main>
-            <div class="links-grid">
-                <a href="https://youtube.com/@matin_creator.developer" class="glass-btn neon-youtube" target="_blank">
-                    <img src="YouTube.jpg" alt="YouTube" class="btn-icon" onerror="this.style.display='none'"> YouTube
+    <!-- Main Landing Content -->
+    <main class="home-wrapper">
+        <section class="hero-card reveal">
+            <div class="profile-ring">
+                <img src="profile.png" alt="Matin Mohammadi" onerror="this.style.display='none'">
+            </div>
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                Open for Creative Projects
+            </div>
+            <h1 class="hero-title">Matin Mohammadi</h1>
+            <p class="hero-subtitle">
+                Mobile & Web Application Developer crafting practical digital products.
+            </p>
+            <p class="hero-hint">
+                This is the final dark Matrix hub. Pick any destination below or from the menu to step out into its own bright, colorful world 👇
+            </p>
+
+            <div class="portal-grid">
+                <a href="en.projects.html" class="portal-btn portal-projects">
+                    <div class="p-icon">🚀</div>
+                    <div class="p-text">
+                        <strong>Projects</strong>
+                        <span>BodyMod & MegaCalc</span>
+                    </div>
                 </a>
-                <a href="https://instagram.com/matin._.creator_developer" class="glass-btn neon-instagram" target="_blank">
-                    <img src="instagram.png" alt="Instagram" class="btn-icon" onerror="this.style.display='none'"> Instagram
+
+                <a href="en.skills.html" class="portal-btn portal-skills">
+                    <div class="p-icon">💻</div>
+                    <div class="p-text">
+                        <strong>Skills</strong>
+                        <span>Languages, Frameworks & Tools</span>
+                    </div>
                 </a>
-                <a href="https://tiktok.com/@matin_creator_developer" class="glass-btn neon-tiktok" target="_blank">
-                    <img src="TikTok.png" alt="TikTok" class="btn-icon" onerror="this.style.display='none'"> TikTok
+
+                <a href="en.support.html" class="portal-btn portal-support">
+                    <div class="p-icon">☕</div>
+                    <div class="p-text">
+                        <strong>Order & Support</strong>
+                        <span>Hire Me or Buy a Coffee</span>
+                    </div>
                 </a>
-                <a href="https://github.com/Matin-Creator-Developer" class="glass-btn neon-github" target="_blank">
-                    <img src="github.jpg" alt="GitHub" class="btn-icon" onerror="this.style.display='none'"> GitHub
+
+                <a href="en.about.html" class="portal-btn portal-about">
+                    <div class="p-icon">📖</div>
+                    <div class="p-text">
+                        <strong>About Me</strong>
+                        <span>How My Coding Journey Started</span>
+                    </div>
                 </a>
-                <a href="https://t.me/matin_creator_developer" class="glass-btn neon-telegram" target="_blank">
-                    <img src="telegram.png" alt="Telegram" class="btn-icon" onerror="this.style.display='none'"> Telegram (PV)
-                </a>
-                <a href="https://t.me/MCD_Ads" class="glass-btn neon-telegram" target="_blank">
-                    <img src="telegram.png" alt="Telegram" class="btn-icon" onerror="this.style.display='none'"> Telegram (Ads)
-                </a>
-                <a href="mailto:info@matin-mohammadi.ir" class="glass-btn neon-gmail">
-                    <img src="Gmail.jpg" alt="Email" class="btn-icon" onerror="this.style.display='none'"> E-mail
-                </a>
-                <a href="https://wa.me/matin_creator_developer" class="glass-btn neon-whatsapp" target="_blank">
-                    <img src="whatsapp.png" alt="WhatsApp" class="btn-icon" onerror="this.style.display='none'"> WhatsApp
-                </a>
-                <a href="https://www.linkedin.com/in/matin-mohammadi-a988a3271" class="glass-btn neon-linkedin" target="_blank">
-                    <img src="linkedin.png" alt="LinkedIn" class="btn-icon" onerror="this.style.display='none'"> LinkedIn
+
+                <a href="en.contact.html" class="portal-btn portal-contact">
+                    <div class="p-icon">💬</div>
+                    <div class="p-text">
+                        <strong>Contact</strong>
+                        <span>Direct Links & Socials</span>
+                    </div>
                 </a>
             </div>
+        </section>
+    </main>
 
-            <!-- باکس خدمات و ثبت سفارش -->
-            <div id="service-box" class="service-box">
-                <h3>Personal Website Design</h3>
-                <p>Dark-themed portfolio with matrix background animation, fully responsive and optimized.</p>
-                <div class="price">1,500,000 Tomans</div>
-                <button id="order-btn" class="order-btn">Order Now (Login Required)</button>
-            </div>
-
-            <!-- پیام موفقیت سایبری (پیش‌فرض مخفی) -->
-            <div id="success-box" class="service-box" style="display: none; border-color: #00ff00; box-shadow: 0 0 20px rgba(0,255,0,0.5);">
-                <h3 style="color: #00ff00;">Transaction Confirmed! 🟢</h3>
-                <p style="color: #ffffff; font-size: 15px; margin-top: 10px; line-height: 1.6;">
-                    Funds transferred to the Matrix central core successfully. Now message me via Telegram or Email above with your project details and let's get started!
-                </p>
-            </div>
-
-            <!-- باکس دونیتو -->
-            <div class="service-box" style="border-color: #ff3333;">
-                <h3 style="color: #ff3333;">Support the System</h3>
-                <p>If you like my architecture and code, you can buy me a coffee to upgrade the base equipment.</p>
-                <a href="https://donito.me/mcd_donate" target="_blank" class="order-btn" style="background-color: #ff3333; color: white; margin-top: 15px; display: inline-block;">Donate to Matin ☕</a>
-            </div>
-        </main>
-
-        <footer>
-            <p>&copy; 2026 | Made with ❤️ by Matin on a budget phone & Termux</p>
-            <a href="https://github.com/Matin-Creator-Developer/matin_creator_developer" target="_blank" style="margin-bottom: 15px; display: inline-block;">
-                <img src="https://img.shields.io/badge/Hosted_on-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hosted on GitHub Pages" style="border-radius: 8px; box-shadow: 0 0 10px rgba(0,255,0,0.3); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+    <!-- Footer with GitHub Pages & Cloudflare Badges -->
+    <footer class="site-footer">
+        <div class="footer-badges">
+            <a href="https://github.com/Matin-Creator-Developer/matin_creator_developer" target="_blank">
+                <img src="https://img.shields.io/badge/Hosted_by-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hosted by GitHub Pages">
             </a>
-        </footer>
-    </div>
+            <a href="https://www.cloudflare.com" target="_blank">
+                <img src="https://img.shields.io/badge/Powered_by-Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Powered by Cloudflare">
+            </a>
+        </div>
+        <p class="footer-copy">&copy; 2026 | Made with ❤️ by Matin on a budget phone & Termux</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>

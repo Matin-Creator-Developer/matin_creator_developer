@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Matin Mohammadi</title>
+    <meta name="description" content="How Matin Mohammadi started coding on a budget Android phone and Termux.">
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-page theme-about">
+
+    <!-- Top Navbar & Hamburger Button -->
+    <nav class="top-nav">
+        <a href="en.home.html" class="nav-brand">
+            <img src="profile.png" alt="Matin Mohammadi" onerror="this.style.display='none'">
+            <span>Matin.Dev</span>
+        </a>
+        <div class="nav-controls">
+            <a href="fa.about.html" class="lang-pill">FA 🇮🇷</a>
+            <button id="menu-open-btn" class="hamburger-btn" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hamburger Drawer -->
+    <div id="drawer-overlay" class="drawer-overlay"></div>
+    <aside id="nav-drawer" class="nav-drawer" aria-label="Site navigation">
+        <div class="drawer-header">
+            <span class="drawer-title">Navigation</span>
+            <button id="menu-close-btn" class="drawer-close" aria-label="Close menu">✕</button>
+        </div>
+        <div class="drawer-links">
+            <a href="en.home.html" class="drawer-link">🏠 Home (Matrix)</a>
+            <a href="en.projects.html" class="drawer-link">🚀 Projects & Apps</a>
+            <a href="en.skills.html" class="drawer-link">💻 Skills & Tech Stack</a>
+            <a href="en.support.html" class="drawer-link">☕ Order & Support</a>
+            <a href="en.about.html" class="drawer-link active">📖 About Me</a>
+            <a href="en.contact.html" class="drawer-link">💬 Contact</a>
+            <a href="index.html" class="drawer-link">💊 Back to Gateway</a>
+        </div>
+        <div class="drawer-footer">matin-mohammadi.ir</div>
+    </aside>
+
+    <main class="page-container">
+        <section class="page-hero reveal">
+            <h1>📖 About Me</h1>
+            <p>The real story behind how I started coding — from hardware limits to shipping real apps.</p>
+        </section>
+
+        <section class="ui-card reveal" style="margin-bottom:20px;">
+            <h2>👋 Hi, I’m Matin Mohammadi</h2>
+            <p style="margin-bottom:14px;">
+                My coding journey didn’t begin on a high-end laptop or desktop workstation. I started everything on a <strong>budget Android smartphone</strong> paired with a physical keyboard, mouse, and the <strong>Termux</strong> Linux environment.
+            </p>
+            <p style="margin-bottom:14px;">
+                Along the way, I learned that limited hardware is never a reason to stop building. Step by step, I moved from basic HTML & CSS to JavaScript, Python, Flutter, Cloudflare Workers, GitHub Actions, and shipping real-world products like <strong>BodyMod</strong> and <strong>MegaCalc</strong>.
+            </p>
+            <p>
+                Everything I’ve built so far comes from countless hours of debugging in the terminal, experimenting hands-on, and a genuine passion for creating software that actually works.
+            </p>
+        </section>
+
+        <section class="cards-grid">
+            <article class="ui-card reveal">
+                <h3>📱 Mobile-First Workflow</h3>
+                <p>From writing code and running Git to configuring Cloudflare DNS and GitHub Pages, my entire workflow was forged directly on Android and Termux.</p>
+            </article>
+            <article class="ui-card reveal">
+                <h3>🧩 Learning by Building</h3>
+                <p>Instead of staying stuck in theory, I learned every technology by building and launching real websites, web tools, and Android applications.</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer with GitHub Pages & Cloudflare Badges -->
+    <footer class="site-footer">
+        <div class="footer-badges">
+            <a href="https://github.com/Matin-Creator-Developer/matin_creator_developer" target="_blank">
+                <img src="https://img.shields.io/badge/Hosted_by-GitHub_Pages-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hosted by GitHub Pages">
+            </a>
+            <a href="https://www.cloudflare.com" target="_blank">
+                <img src="https://img.shields.io/badge/Powered_by-Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Powered by Cloudflare">
+            </a>
+        </div>
+        <p class="footer-copy">&copy; 2026 | Made with ❤️ by Matin on a budget phone & Termux</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
