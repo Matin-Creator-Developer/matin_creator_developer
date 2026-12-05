@@ -30,8 +30,8 @@ function initGateway() {
             w1: '> اتصال به دروازه مرکزی برقرار شد...',
             w2: '> هشدار: با عبور از این دروازه وارد دنیای واقعی کدنویسی و پروژه‌های متین می‌شوید.',
             w3: '> انتخاب با توست: کپسول قرمز برای ورود، کپسول آبی برای بازگشت.',
-            redText: 'ورود',
-            blueText: 'خروج',
+            redText: 'Enter',
+            blueText: 'Exit',
             redHref: 'fa.home.html'
         },
         en: {
@@ -67,7 +67,7 @@ function initGateway() {
             const el = els[lineIdx];
             if (el) el.classList.add('cursor-active');
             // ۳ بار چشمک زدن کرسر (3 * 340ms ≈ 1020ms) قبل از شروع تایپ هر خط
-            setTimeout(typeChar, 1020);
+            setTimeout(typeChar, 1950);
         }
 
         function typeChar() {
@@ -112,14 +112,53 @@ function initGateway() {
         });
     }
 
-    if (redPill && blackHole) {
+    let isExiting = false;
+    function runCommand(cmdText, onDone) {
+        if (isExiting) return;
+        isExiting = true;
+        typingToken++;
+        [warn1, warn2, warn3].forEach(el => { if (el) el.classList.remove('cursor-active'); });
+        const termBody = document.querySelector('.terminal-body');
+        if (!termBody) { onDone(); return; }
+        let cmdLine = document.getElementById('cmd-line');
+        if (!cmdLine) {
+            cmdLine = document.createElement('p');
+            cmdLine.id = 'cmd-line';
+            cmdLine.className = 'cmd-line cursor-solid';
+            termBody.appendChild(cmdLine);
+        }
+        cmdLine.textContent = '';
+        let i = 0;
+        function stepCmd() {
+            if (i < cmdText.length) {
+                cmdLine.textContent += cmdText.charAt(i);
+                i++;
+                setTimeout(stepCmd, 65);
+            } else {
+                setTimeout(onDone, 280);
+            }
+        }
+        stepCmd();
+    }
+
+    if (redPill) {
         redPill.addEventListener('click', (e) => {
             e.preventDefault();
             const target = redPill.getAttribute('href');
-            blackHole.classList.add('active');
-            setTimeout(() => {
+            runCommand('> Enter', () => {
+                if (blackHole) blackHole.classList.add('active');
+                setTimeout(() => { window.location.href = target; }, 780);
+            });
+        });
+    }
+
+    if (bluePill) {
+        bluePill.addEventListener('click', (e) => {
+            e.preventDefault();
+            const target = bluePill.getAttribute('href') || 'https://google.com';
+            runCommand('> Exit', () => {
                 window.location.href = target;
-            }, 780);
+            });
         });
     }
 

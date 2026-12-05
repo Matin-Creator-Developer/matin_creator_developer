@@ -152,7 +152,22 @@ body#gateway {
     margin-inline-start: 4px;
     color: var(--matrix-green);
     text-shadow: 0 0 8px var(--matrix-green);
-    animation: termBlink 0.34s step-end infinite;
+    animation: termBlink 0.65s step-end infinite;
+}
+
+.terminal-body p.cursor-solid::after {
+    content: "█";
+    display: inline-block;
+    margin-inline-start: 4px;
+    color: var(--matrix-green);
+    text-shadow: 0 0 8px var(--matrix-green);
+}
+
+.terminal-body p.cmd-line {
+    direction: ltr;
+    text-align: left;
+    color: var(--matrix-cyan);
+    font-weight: 700;
 }
 
 @keyframes termBlink {
@@ -450,6 +465,7 @@ body.home-body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    direction: ltr;
     z-index: 1000;
     backdrop-filter: blur(14px);
 }
@@ -573,12 +589,10 @@ body.home-body {
     transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-[dir="rtl"] .nav-drawer {
-    left: 0;
-    transform: translateX(-105%);
-}
+[dir="rtl"] .nav-drawer,
 [dir="ltr"] .nav-drawer {
     right: 0;
+    left: auto;
     transform: translateX(105%);
 }
 .nav-drawer.open {
