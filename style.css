@@ -138,10 +138,26 @@ body#gateway {
 .terminal-body {
     padding: 24px 22px;
     min-height: 155px;
-    font-size: 15px;
+    font-family: var(--font-mono), var(--font-fa);
+    font-size: 14.5px;
+    letter-spacing: 0.2px;
     display: flex;
     flex-direction: column;
     gap: 12px;
+}
+
+.terminal-body p.cursor-active::after {
+    content: "█";
+    display: inline-block;
+    margin-inline-start: 4px;
+    color: var(--matrix-green);
+    text-shadow: 0 0 8px var(--matrix-green);
+    animation: termBlink 0.34s step-end infinite;
+}
+
+@keyframes termBlink {
+    0%, 50% { opacity: 1; }
+    50.01%, 100% { opacity: 0; }
 }
 
 .terminal-body p {

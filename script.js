@@ -51,27 +51,43 @@ function initGateway() {
 
     function typeLines(lines, token) {
         const els = [warn1, warn2, warn3];
-        els.forEach(el => { if (el) el.textContent = ''; });
+        els.forEach(el => {
+            if (el) {
+                el.textContent = '';
+                el.classList.remove('cursor-active');
+            }
+        });
 
         let lineIdx = 0;
         let charIdx = 0;
 
-        function step() {
-            if (token !== typingToken) return;
-            if (lineIdx >= lines.length) return;
+        function startLine() {
+            if (token !== typingToken || lineIdx >= lines.length) return;
+            els.forEach(el => { if (el) el.classList.remove('cursor-active'); });
+            const el = els[lineIdx];
+            if (el) el.classList.add('cursor-active');
+            // ۳ بار چشمک زدن کرسر (3 * 340ms ≈ 1020ms) قبل از شروع تایپ هر خط
+            setTimeout(typeChar, 1020);
+        }
+
+        function typeChar() {
+            if (token !== typingToken || lineIdx >= lines.length) return;
             const el = els[lineIdx];
             const text = lines[lineIdx];
             if (el && charIdx < text.length) {
                 el.textContent += text.charAt(charIdx);
                 charIdx++;
-                setTimeout(step, 24);
+                setTimeout(typeChar, 22 + Math.floor(Math.random() * 18));
             } else {
                 lineIdx++;
                 charIdx = 0;
-                setTimeout(step, 220);
+                if (lineIdx < lines.length) {
+                    setTimeout(startLine, 180);
+                }
             }
         }
-        step();
+
+        startLine();
     }
 
     function applyGatewayLang(lang) {
