@@ -983,3 +983,14 @@ body.theme-contact {
     .portal-grid { grid-template-columns: 1fr; }
     .page-hero { padding: 26px 18px; }
 }
+
+.store-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    border-radius: 4px;
+}
+.btn-play { background: #0f9d58; color: #fff; }
+.btn-apple { background: #111827; color: #fff; }
+.btn-soon { opacity: 0.82; cursor: default; }
+.btn-soon:hover { transform: none; filter: none; }
