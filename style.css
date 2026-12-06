@@ -994,3 +994,41 @@ body.theme-contact {
 .btn-apple { background: #111827; color: #fff; }
 .btn-soon { opacity: 0.82; cursor: default; }
 .btn-soon:hover { transform: none; filter: none; }
+
+/* === استایل جدید دکمه‌های بزرگ و تک‌رنگ (مثل تگ مهارت‌ها) === */
+.theme-projects .btn-row {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    margin-top: 20px !important;
+}
+
+.theme-projects .action-btn {
+    background: #eef6fc !important;
+    color: #0f172a !important;
+    border: 1.5px solid #cde4f7 !important;
+    padding: 14px 20px !important;
+    font-size: 1.08rem !important;
+    font-weight: 700 !important;
+    border-radius: 16px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.05) !important;
+    transition: transform 0.2s ease, background 0.2s ease !important;
+}
+
+.theme-projects .action-btn:hover {
+    background: #dceefa !important;
+    transform: translateY(-2px) !important;
+}
+
+.theme-projects .action-btn .store-icon {
+    width: 32px !important;
+    height: 32px !important;
+    object-fit: contain !important;
+    flex-shrink: 0 !important;
+}
